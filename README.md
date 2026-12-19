@@ -74,14 +74,7 @@ An online clothing retailer wants to understand where its revenue and profit com
 ## Repository structure
 
 ```
-notebooks/    02_cleaning, 03_analysis_simple, 03_analysis (Jupyter notebooks)
+notebooks/    02_cleaning, 03_analysis (Jupyter notebooks)
 dashboard/    Power BI file and dashboard screenshots
 docs/         cleaning log, findings summary, project workflow, presentation
 ```
-
-## How to reproduce
-
-1. Download the dataset from the Kaggle link above and save the CSV files in `data/raw/`.
-2. Run `notebooks/02_cleaning.ipynb` to create the cleaned files in `data/clean/`.
-3. Run `notebooks/03_analysis_simple.ipynb` for the analysis.
-4. Open `dashboard/ecommerce_dashboard.pbix` in Power BI Desktop and point the data source to `data/clean/`.
